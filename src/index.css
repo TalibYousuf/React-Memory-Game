@@ -1,0 +1,14 @@
+/* Minimal reset + Tailwind-friendly */
+
+body {
+  margin: 0;
+  min-width: 320px;
+  min-height: 100vh;
+  font-family: system-ui, sans-serif;
+  background-color: #f4f4f4;
+}
+
+h1 {
+  line-height: 1.1;
+}
+
